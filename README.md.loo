@@ -1,0 +1,36 @@
+  Application de Gestion de Stock (Excel)
+
+1. Présentation du projet
+Ce projet consiste en une application de gestion de stock développée avec Excel, permettant de suivre les entrées et sorties des produits, de contrôler les niveaux de stock et d’organiser les données de manière efficace.
+
+2. Outils et technologies utilisés
+- Microsoft Excel
+- Formulaire de saisie
+- Macros (automatisation)
+- Tableaux structurés
+
+3. Fonctionnalités
+- Ajout de produits via un formulaire- 
+- Enregistrement des sorties de stock
+- Mise à jour automatique des données
+- Suivi des produits en temps réel
+- Organisation claire des informations
+
+4. Fonctionnement
+- Création d’un système simple pour gérer les mouvements de stock
+- Automatisation de l’enregistrement des données avec macros
+- Utilisation de tableaux pour structurer et organiser les informations
+- Suivi des entrées et sorties de produits
+
+5.Avantages
+- Simplification de la gestion de stock
+- Réduction des erreurs manuelles
+- Gain de temps grâce à l’automatisation
+- Meilleure organisation des donnée
+
+
+6.Contenu du projet
+* Fichier Excel (application)
+* Captures d’écran
+* README.md
+
